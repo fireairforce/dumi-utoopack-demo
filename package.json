@@ -12,6 +12,7 @@
   "authors": [
     "zoomdong07@gmail.com"
   ],
+  "type": "module",
   "license": "MIT",
   "commitlint": {
     "extends": [
